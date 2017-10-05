@@ -1,9 +1,9 @@
-Welcome to the homeRestaurant wiki!
+# Welcome to the homeRestaurant wiki!
 
-##Name: 
+## Name: 
 
   HomeRestaurant Mobile App
-##Team: 
+## Team: 
 
   Miguel Fletes, Project Manager
   Email: mfletes@csumb.edu
