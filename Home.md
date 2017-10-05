@@ -58,24 +58,24 @@ _[System Overview](https://gyazo.com/ff6ffddd98d7f359a9011de4ec6115c1)_
 _Some of the ways are project can be derailed is our inexperience with some of the technologies we will be using. APIs like the google maps API and ingredients API are ones our team has to learn and getting all the APIs will be using to work together will be a big task for this project to move forward._
 
 
-## Milestones
+# Milestones
 
 
-# Milestone 1: 
+## Milestone 1: 
 
 **Middle of Oct: what will be the foundation?**
 
 _Start the base of the app by creating a map that will locate the geolocation of the user, perhaps create a simple login that will not include Facebook authentication._
 
 
-# Milestone 2,
+## Milestone 2,
  
 **Beginning of Nov: what will be the big features?**
 
 _Building on the previous milestone, add Facebook Login with also the ability to create a custom login, and have a sellers page with a form to show the product you’re selling, price, and ingredients._
 
 
-# Milestone 3
+## Milestone 3
 
 **Due End of Nov: what are the finishing touches?**
 
