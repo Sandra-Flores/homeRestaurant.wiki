@@ -6,23 +6,41 @@
 ## Team: 
 
   Miguel Fletes, Project Manager
+
   Email: mfletes@csumb.edu
+
   Github: https://github.com/MiguelFletes
+
   Slack: @mfletes
 
+
+
   Cristian Galvan, Software Architect 
+
   Email: crgalvan@csumb.edu
+
   Github: https://github.com/navlagg
+
   Slack: @navlag
 
+
+
   Sandra Flores, System Engineer
+
   Email: sfloressilverio@csumb.edu
+
   Github: https://github.com/Sandra-Flores
+
   Slack: @sandra
 
+
+
   Erik Fjetland
-  Email: efjetland@csumb.edu 
+
+  Email: efjetland@csumb.edu
+ 
   Github: https://github.com/efjet
+
   Slack: @efjetland
 
 
