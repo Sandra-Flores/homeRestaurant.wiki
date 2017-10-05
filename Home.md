@@ -35,7 +35,7 @@
 
 
 
-  **Erik Fjetland**
+  **Erik Fjetland, QA Manager**
 
   Email: efjetland@csumb.edu
  
