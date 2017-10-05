@@ -51,13 +51,14 @@ _Version Control System and Deployment: Git, Heroku_
 _[System Overview](https://gyazo.com/ff6ffddd98d7f359a9011de4ec6115c1)_
 
 
-Dependencies and risks:
+##Dependencies and risks:
+
  **What could go wrong?**
 
 _Some of the ways are project can be derailed is our inexperience with some of the technologies we will be using. APIs like the google maps API and ingredients API are ones our team has to learn and getting all the APIs will be using to work together will be a big task for this project to move forward._
 
 
-##Milestones
+## Milestones
 
 
 # Milestone 1: 
