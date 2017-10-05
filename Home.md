@@ -29,8 +29,8 @@ Welcome to the homeRestaurant wiki!
 ## Deliverables: 
 **What are the pieces of software that you will produce?**
 
-_Our goal is to have a fully functional android application. The application will allow the user to log in as a cook or a customer. The application will allow the user( as customer)  to search through a list of places with food or a cooks available near their location. A a cook the user has the choice of either selling their cooked food or taking in orders from the customer. _
-  _We are aiming to have the application use each user's location and information to get directions via their GPS to get to the destination of their food._ 
+_Our goal is to have a fully functional android application. The application will allow the user to log in as a cook or a customer. The application will allow the user( as customer)  to search through a list of places with food or a cooks available near their location. A a cook the user has the choice of either selling their cooked food or taking in orders from the customer.
+We are aiming to have the application use each user's location and information to get directions via their GPS to get to the destination of their food._ 
 
 
 ## Motivation:
