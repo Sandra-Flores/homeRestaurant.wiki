@@ -51,7 +51,7 @@ _Version Control System and Deployment: Git, Heroku_
 _[System Overview](https://gyazo.com/ff6ffddd98d7f359a9011de4ec6115c1)_
 
 
-##Dependencies and risks:
+## Dependencies and risks:
 
  **What could go wrong?**
 
