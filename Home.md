@@ -35,10 +35,10 @@ We are aiming to have the application use each user's location and information t
 
 ## Motivation:
 
-_The Home Restaurant application is aimed to those who have minimal time to cook, as the average person has a long work day or slammed with school, to find an alternative to a restaurant or fast food by providing a way to locate home cooked meals. This allows for an easy way to get food without all the additives most fast food places provide and a great way to start a business from home. _
+_The Home Restaurant application is aimed to those who have minimal time to cook, as the average person has a long work day or slammed with school, to find an alternative to a restaurant or fast food by providing a way to locate home cooked meals. This allows for an easy way to get food without all the additives most fast food places provide and a great way to start a business from home._
 
 ## Approach and Technologies: 
-**What will you be using to make this? **
+**What will you be using to make this?**
 
 _Platform: Using Android studio to create an android mobile app using Amazon Web services as cloud computing._
 
@@ -57,28 +57,28 @@ Dependencies and risks:
 _Some of the ways are project can be derailed is our inexperience with some of the technologies we will be using. APIs like the google maps API and ingredients API are ones our team has to learn and getting all the APIs will be using to work together will be a big task for this project to move forward._
 
 
-##**Milestones **
+##Milestones
 
 
 # Milestone 1: 
 
 **Middle of Oct: what will be the foundation?**
 
-_Start the base of the app by creating a map that will locate the geolocation of the user, perhaps create a simple login that will not include Facebook authentication. _
+_Start the base of the app by creating a map that will locate the geolocation of the user, perhaps create a simple login that will not include Facebook authentication._
 
 
 # Milestone 2,
  
 **Beginning of Nov: what will be the big features?**
 
-_Building on the previous milestone, add Facebook Login with also the ability to create a custom login, and have a sellers page with a form to show the product you’re selling, price, and ingredients. _
+_Building on the previous milestone, add Facebook Login with also the ability to create a custom login, and have a sellers page with a form to show the product you’re selling, price, and ingredients._
 
 
 # Milestone 3
 
 **Due End of Nov: what are the finishing touches?**
 
-_Finish up all bugs, have the buyers be able to locate any local areas to purchase home cooked meals, range them from lowest to highest, nearest, etc. Be able to fully log in into accounts, save information and sellers have timers in which what time frame they made their food as things could expire. _
+_Finish up all bugs, have the buyers be able to locate any local areas to purchase home cooked meals, range them from lowest to highest, nearest, etc. Be able to fully log in into accounts, save information and sellers have timers in which what time frame they made their food as things could expire._
 
 
 
