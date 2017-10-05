@@ -5,7 +5,7 @@
   HomeRestaurant Mobile App
 ## Team: 
 
-  Miguel Fletes, Project Manager
+  **Miguel Fletes, Project Manager**
 
   Email: mfletes@csumb.edu
 
@@ -15,7 +15,7 @@
 
 
 
-  Cristian Galvan, Software Architect 
+  **Cristian Galvan, Software Architect** 
 
   Email: crgalvan@csumb.edu
 
@@ -25,7 +25,7 @@
 
 
 
-  Sandra Flores, System Engineer
+  **Sandra Flores, System Engineer**
 
   Email: sfloressilverio@csumb.edu
 
@@ -35,7 +35,7 @@
 
 
 
-  Erik Fjetland
+  **Erik Fjetland**
 
   Email: efjetland@csumb.edu
  
