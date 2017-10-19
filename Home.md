@@ -2,7 +2,7 @@
 
 ## Name: 
 
-  HomeRestaurant Mobile App
+  HomeRestaurant Web App
 ## Team: 
 
   **Miguel Fletes, Project Manager**
