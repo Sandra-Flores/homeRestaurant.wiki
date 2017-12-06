@@ -3,7 +3,7 @@
 ### User Story 1:
 
 _As a hobby baker, I want to sell some of my baked goods, so that I don’t have to worry about being able to eat it all._
-* Provide an android application that allows the user to sell any cooked goods in a provided area
+* Provide a website that allows the user to sell any cooked goods in a provided area
 
 
 
@@ -86,7 +86,7 @@ _As a user, I want to know when the food will be ready, so that I am not there b
 
 _As a seller, I want to be able to choose my own hours of operation, so that I am free to do what i want._
 * The cook will be allowed to set his availability hours
-* The app will allow them to change/update them whenever they want in their profile
+* The app will allow them to change/update them whenever they want in their restaurant page
 
 
 
